@@ -55,7 +55,9 @@ func main() {
 				if err != nil {
 					log.Fatalln(err)
 				}
-				fmt.Println("Result written to log.json")
+				if len(foundMatches) != 0 {
+					fmt.Println("Result written to log.json")
+				}
 			} else {
 				fmt.Println("No target key (criteria for find) inserted or no target value (criteria for value)")
 				return
